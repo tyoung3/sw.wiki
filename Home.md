@@ -8,7 +8,7 @@ StreamWork provides a convenient framework for building and executing
 a Go program from one or more separately defined and tested, collections
 of consistent, thread-safe, StreamWork components. docs/images/
 
-[Home Page] https://sw.twyoung.com
+Home Page: https://sw.twyoung.com
 
   
 
