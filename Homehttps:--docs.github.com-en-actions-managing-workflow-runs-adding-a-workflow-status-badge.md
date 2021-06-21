@@ -1,2 +1,0 @@
-Welcome to the sw wiki!
-https://docs.github.com/en/actions/managing-workflow-runs/adding-a-workflow-status-badge
